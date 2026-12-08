@@ -27,7 +27,7 @@ const SITE = {
   tiktokNom: '@dongshoes.tg',
   instagram: 'https://www.instagram.com/dong.shoes.tg',
   instagramNom: '@dong.shoes.tg',
-  url: 'https://alexcruss.github.io/dongshoes/',
+  url: 'https://dekopigold.github.io/dongshoes/',
   portfolio: 'https://pierredegboevi.com/',
   realisation: 'Pierre Kossi DEGBOEVI'
 };

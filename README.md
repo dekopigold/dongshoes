@@ -3,7 +3,7 @@
 Site vitrine de **Dongshoes** (page Facebook « Dong »), chaussures en cuir pour homme à Avédji, Lomé (Togo). Les clients voient les modèles et commandent sur WhatsApp avec un message déjà rempli (modèle, pointure, couleur).
 
 - Réseaux : [Facebook Dong](https://www.facebook.com/profile.php?id=61586924373002) · [TikTok @dongshoes.tg](https://www.tiktok.com/@dongshoes.tg) · [Instagram @dong.shoes.tg](https://www.instagram.com/dong.shoes.tg)
-- Adresse prévue : https://alexcruss.github.io/dongshoes/
+- Adresse prévue : https://dekopigold.github.io/dongshoes/
 - Mise en page inspirée du modèle fourni : bandeau bordeaux avec logo au centre, grand visuel, mosaïque de bannières, grille « Nos modèles » avec onglets.
 
 ## Pour… / Modifier
@@ -47,7 +47,7 @@ Présentation, téléphone +228 72 42 42 17, e-mail Dongshoestg@gmail.com, adres
 - Référencement : title, description, canonical, Open Graph, données structurées `ShoeStore` + `WebSite` + `FAQPage`, `sitemap.xml`, `robots.txt`.
 - Test local : `py -m http.server 8090 --directory DONGSHOES` puis http://localhost:8090
 
-## Publication (GitHub Pages, compte alexcruss)
+## Publication (GitHub Pages, compte dekopigold)
 
 1. Créer le dépôt `dongshoes` sur GitHub, y pousser ce dossier sur `main`.
 2. Settings → Pages → Source : **GitHub Actions**. Le workflow `.github/workflows/static.yml` publie à chaque push.
@@ -55,7 +55,7 @@ Présentation, téléphone +228 72 42 42 17, e-mail Dongshoestg@gmail.com, adres
 
 ## Google
 
-1. Search Console → ajouter `https://alexcruss.github.io/dongshoes/` → méthode **balise HTML** → coller la balise dans `index.html` (emplacement commenté).
+1. Search Console → ajouter `https://dekopigold.github.io/dongshoes/` → méthode **balise HTML** → coller la balise dans `index.html` (emplacement commenté).
 2. Envoyer `sitemap.xml`.
 3. Inspection d'URL → **Demander l'indexation**.
 4. Google Business Profile : à créer par le client (catégorie « Magasin de chaussures », Lomé), avec le lien du site.
