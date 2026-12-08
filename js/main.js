@@ -38,9 +38,8 @@
     reveler($$('.sec-head'), 0);
     reveler($$('.features-in .feature'), 110);
     reveler($$('.mosaic .tile'), 110, 3);
-    reveler($$('.about-art, .about-text, .social'), 140);
-    reveler($$('.banner'), 0);
-    reveler($$('.contact-in > *'), 120);
+    reveler($$('.statement-in > *'), 160);
+    reveler($$('.contact-in > *, .campaign-text > *'), 110);
     if (!animer) return;
     var barre = document.createElement('div');
     barre.className = 'progression'; barre.setAttribute('aria-hidden', 'true');
@@ -203,7 +202,7 @@
             (p.detail ? '<p class="card-note">' + esc(p.detail) + '</p>' : '') +
             '<p class="card-price' + (prixTbc ? ' tbc' : '') + '">' + (prixTbc ? 'Prix à confirmer' : esc(p.prix)) + '</p>' +
             (p.exemple ? '<p class="card-note">Modèle d\'exemple</p>' : '') +
-            '<a class="btn btn-line" href="' + lienWhatsApp(messageProduit(p)) + '" target="_blank" rel="noopener">Commander</a>' +
+            '<a class="pill pill-soft pill-sm" href="' + lienWhatsApp(messageProduit(p)) + '" target="_blank" rel="noopener">Commander</a>' +
           '</div></article>';
       }).join('') : '<p class="empty">Aucun modèle dans cette catégorie pour le moment. Demandez les nouveautés sur WhatsApp.</p>';
       reveler($$('.card', grille), 90, getComputedStyle(grille).gridTemplateColumns.split(' ').length || 4);
