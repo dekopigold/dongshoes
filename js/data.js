@@ -28,7 +28,7 @@ const SITE = {
   instagram: 'https://www.instagram.com/dong.shoes.tg',
   instagramNom: '@dong.shoes.tg',
   url: 'https://dekopigold.github.io/dongshoes/',
-  portfolio: 'https://pierredegboevi.com/',
+  portfolio: 'https://produits.pierredegboevi.com/',
   realisation: 'DEKOPI GOLD'
 };
 
