@@ -29,7 +29,7 @@ const SITE = {
   instagramNom: '@dong.shoes.tg',
   url: 'https://dekopigold.github.io/dongshoes/',
   portfolio: 'https://pierredegboevi.com/',
-  realisation: 'Pierre Kossi DEGBOEVI'
+  realisation: 'DEKOPI GOLD'
 };
 
 /* Grandes images d'accueil (diaporama) */
