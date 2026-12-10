@@ -46,6 +46,7 @@ Présentation, téléphone +228 72 42 42 17, e-mail Dongshoestg@gmail.com, adres
 - Pas de `alert()` / `confirm()`.
 - Référencement : title, description, canonical, Open Graph, données structurées `ShoeStore` + `WebSite` + `FAQPage`, `sitemap.xml`, `robots.txt`.
 - Test local : `py -m http.server 8090 --directory DONGSHOES` puis http://localhost:8090
+- Animations : `css/animations-pme.css` et `js/animations-pme.js` (sans bibliothèque, environ 4 Ko compressés), réglés sur la balise `<script>` en bas de `index.html`. Ajoutés : bouton magnétique, halo blanc et carte inclinée sur les modèles et les styles, curseur (anneau noir), menu déroulant Mocassins / Derbies sous « Nouveautés » (sur téléphone, les deux liens restent dans le menu comme avant), bouton retour en haut au-dessus du bouton WhatsApp. Les effets liés à la souris ne tournent que sur ordinateur ; rien ne bouge si le téléphone demande moins d'animations. Pas d'ombre ni de couleur ajoutée (voir `DESIGN.md`). Le reste (menu collant, apparition, défilement doux, survol) existait déjà.
 
 ## Publication (GitHub Pages, compte dekopigold)
 

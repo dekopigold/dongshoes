@@ -229,3 +229,11 @@ button { font: inherit; color: inherit; }
   .videos-list { gap: 6px; }
   .footer-cols { grid-template-columns: 1fr; gap: 28px; }
 }
+
+/* ---------- Animations (css/animations-pme.css) : noir et blanc, sans ombre ---------- */
+:root { --ap-accent: #111111; --ap-fond: #111111; --ap-texte: #ffffff; --ap-halo: rgba(255, 255, 255, .22); }
+.ap-haut { box-shadow: 0 0 0 2px var(--white); }
+.ap-bureau .ap-deroule-menu { border-radius: 0; box-shadow: none; border-color: var(--hairline); }
+.ap-bureau .nav .ap-deroule-menu a { padding: 10px 12px; border-bottom: 0; border-radius: 0; color: var(--ink); }
+.ap-bureau .nav .ap-deroule-menu a:hover { background: var(--cloud); color: var(--ink); }
+.ap-bureau .nav .ap-deroule > a { padding-right: 2px; }
