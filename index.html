@@ -27,7 +27,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link rel="stylesheet" href="css/animations-pme.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=8">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -93,9 +94,14 @@
       <img src="img/logo-dong.png" alt="Dong, the strength to grow" width="494" height="138">
     </a>
     <div id="nav" class="nav">
-      <a href="#modeles" data-goto-cat="tous">Nouveautés</a>
-      <a href="#modeles" data-goto-cat="mocassins">Mocassins</a>
-      <a href="#modeles" data-goto-cat="derbies">Derbies</a>
+      <div class="ap-deroule ap-deroule--plat">
+        <a href="#modeles" data-goto-cat="tous">Nouveautés</a>
+        <button class="ap-deroule-btn" type="button" aria-expanded="false" aria-controls="menu-styles" aria-label="Styles de chaussures"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+        <ul class="ap-deroule-menu" id="menu-styles">
+          <li><a href="#modeles" data-goto-cat="mocassins">Mocassins</a></li>
+          <li><a href="#modeles" data-goto-cat="derbies">Derbies</a></li>
+        </ul>
+      </div>
       <a href="#videos">Vidéos</a>
       <a href="#apropos">La marque</a>
       <a href="#faq">Aide</a>
@@ -215,5 +221,6 @@
 
 <script src="js/data.js?v=5"></script>
 <script src="js/main.js?v=4"></script>
+<script src="js/animations-pme.js?v=1" data-cartes=".card, .tile" data-boutons=".pill, .wa-float" data-entete=".header" data-wa=".wa-float" data-bureau="(min-width: 961px)" data-sans="apparition collant doux appui"></script>
 </body>
 </html>
